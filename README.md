@@ -1,4 +1,4 @@
-# GNSS_antennna
+# GNSS antennna
 
 ## Task
 "You are tasked with coming up with an acceptable antenna design, matching
